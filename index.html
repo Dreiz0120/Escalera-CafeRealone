@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sample website concept for Escalera Cafe, Binangonan, Rizal.">
+  <title>Escalera Cafe | Sample Concept</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="topbar">
+    <a href="#home" class="logo">ESCALERA</a>
+    <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <p class="eyebrow">SAMPLE CONCEPT</p>
+      <h1>ESCALERA</h1>
+      <p class="tagline">Filipino comfort food, sourdough pizza, coffee and sunset city views.</p>
+      <p class="rating"><span class="stars">★★★★★</span> 4.4 · 3,313 Google reviews</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn">See the Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+      <p class="price-range">₱500 to ₱1,500 per person</p>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section id="highlights" class="wrap">
+      <h2>Why People Love It</h2>
+      <div class="highlights">
+        <article class="hl"><span class="icon">🌅</span><h3>Sunset Views</h3><p>Watch the sky change and the city lights come on.</p></article>
+        <article class="hl"><span class="icon">🍕</span><h3>Sourdough Pizza</h3><p>12-inch artisan pizzas, made fresh to order.</p></article>
+        <article class="hl"><span class="icon">🇵🇭</span><h3>Filipino Classics</h3><p>Bagnet, adobo, bistek and caldereta done right.</p></article>
+        <article class="hl"><span class="icon">☕</span><h3>Coffee and Coolers</h3><p>Lattes, frappes and fruity iced drinks.</p></article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="wrap about">
+      <h2>Our Story</h2>
+      <p>Escalera is a relaxed hilltop spot for family dinners, birthdays, dates and coffee with friends. Come for the food, stay for the view.</p>
+      <ul class="facts">
+        <li>🍽️ Dine-in</li>
+        <li>🛍️ Takeout</li>
+        <li>🎉 Good for groups and events</li>
+        <li>👶 Kid's menu available</li>
+        <li>🏳️‍🌈 LGBTQ+ friendly</li>
+      </ul>
+      <p class="small-note">Sample text written for a website concept.</p>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="wrap">
+      <h2>Our Menu</h2>
+
+      <div class="tools">
+        <label for="search" class="sr-only">Search the menu</label>
+        <input id="search" type="search" placeholder="Search dishes (try: pasta, beef, cheese)">
+
+        <div id="filters" class="filters">
+          <button class="filter active" data-cat="all">All</button>
+          <button class="filter" data-cat="starters">Starters</button>
+          <button class="filter" data-cat="mains">Mains</button>
+          <button class="filter" data-cat="burgers">Burgers</button>
+          <button class="filter" data-cat="pasta">Pasta</button>
+          <button class="filter" data-cat="pizza">Pizza</button>
+          <button class="filter" data-cat="sweets">Sweets</button>
+          <button class="filter" data-cat="drinks">Drinks</button>
+        </div>
+      </div>
+
+      <div id="items" class="items">
+
+        <!-- STARTERS -->
+        <article class="item" data-cat="starters" data-name="BBQ Corn Ribs" data-price="295">
+          <h3>BBQ Corn Ribs</h3>
+          <p class="desc">Fire-roasted corn with house-made secret spice rub and charred lime.</p>
+          <div class="row"><span class="price">₱295</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="starters" data-name="Mushroom Fritura" data-price="399">
+          <h3>Mushroom Fritura</h3>
+          <p class="desc">Lightly breaded oyster mushrooms, fried until delicately golden and crisp.</p>
+          <div class="row"><span class="price">₱399</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="starters" data-name="Nachos Supreme" data-price="520">
+          <h3>Nachos Supreme <span class="tag">Fan Favorite</span></h3>
+          <p class="desc">Nachos chips with savory ground beef and creamy morney sauce dip.</p>
+          <div class="row"><span class="price">₱520</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="starters" data-name="Baked Laing con Quezo" data-price="499">
+          <h3>Baked Laing con Quezo</h3>
+          <p class="desc">Gratinated laing topped with gruyere cheese and green peppers.</p>
+          <div class="row"><span class="price">₱499</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="starters" data-name="4 Cheese Banana Heart Tortilla" data-price="520">
+          <h3>4 Cheese Banana Heart Tortilla</h3>
+          <p class="desc">Crispy fried tortilla with a creamy four-cheese banana heart and spinach dip.</p>
+          <div class="row"><span class="price">₱520</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="starters" data-name="Nilasing na Halaan" data-price="550">
+          <h3>Nilasing na Halaan</h3>
+          <p class="desc">Manila clams sauteed with spicy chorizo in white wine and garlic. Served with toasted sourdough.</p>
+          <div class="row"><span class="price">₱550</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="starters" data-name="Summer Salad" data-price="525">
+          <h3>Summer Salad</h3>
+          <p class="desc">Fresh lettuce with spicy cherry tomatoes and ripe strawberries, finished with a sherry vinaigrette.</p>
+          <div class="row"><span class="price">₱525</span><button class="add">Add +</button></div>
+        </article>
+
+        <!-- MAINS -->
+        <article class="item" data-cat="mains" data-name="Bistek Tagalog" data-price="499">
+          <h3>Bistek Tagalog</h3>
+          <p class="desc">Beef bistek tagalog with white onion rings, served with rice.</p>
+          <div class="row"><span class="price">₱499</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Beef Caldereta" data-price="499">
+          <h3>Beef Caldereta</h3>
+          <p class="desc">Beef caldereta with blanched potato and carrots, served with rice.</p>
+          <div class="row"><span class="price">₱499</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Twice Cooked Adobo" data-price="430">
+          <h3>Twice Cooked Adobo</h3>
+          <p class="desc">Pork adobo with pickled onion, rice and a fried egg.</p>
+          <div class="row"><span class="price">₱430</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Bagnet and Bagoong Rice" data-price="450">
+          <h3>Bagnet &amp; Bagoong Rice <span class="tag">Best Seller</span></h3>
+          <p class="desc">Fried pork, bagoong rice, pickled jicama and mango, pickled red onion and spiced vinegar.</p>
+          <div class="row"><span class="price">₱450</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Beef Tapa" data-price="499">
+          <h3>Beef Tapa</h3>
+          <p class="desc">Tender beef tapa with garlic rice and 2 fried eggs, pickled jicama and mango on the side.</p>
+          <div class="row"><span class="price">₱499</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Escalera Fried Chicken" data-price="450">
+          <h3>Escalera Fried Chicken</h3>
+          <p class="desc">Golden buttermilk-fried chicken with BBQ corn ribs, soft brioche roll and house-made gravy.</p>
+          <div class="row"><span class="price">₱450</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Bagnet Kare Kare" data-price="650">
+          <h3>Bagnet Kare Kare <span class="tag">For 2</span></h3>
+          <p class="desc">Fried crispy pork in a rich house-made kare-kare sauce with vegetables and shrimp paste.</p>
+          <div class="row"><span class="price">₱650</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="mains" data-name="Bistek Glazed Pork Chop" data-price="750">
+          <h3>Bistek-Glazed Heritage Pork Chop</h3>
+          <p class="desc">Prime bone-in pork chop grilled in a reduced bistek jus. Petite size shown (300g).</p>
+          <div class="row"><span class="price">₱750</span><button class="add">Add +</button></div>
+        </article>
+
+        <!-- BURGERS -->
+        <article class="item" data-cat="burgers" data-name="Escalera Burger" data-price="430">
+          <h3>Escalera Burger</h3>
+          <p class="desc">100% beef patty in a toasted burger bun with melted cheese, caramelized onions, lettuce and tomato. Served with fries.</p>
+          <div class="row"><span class="price">₱430</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="burgers" data-name="BBQ Beef Burger" data-price="450">
+          <h3>BBQ Beef Burger</h3>
+          <p class="desc">Beef patty with crispy onions, lettuce, tomato and BBQ sauce. Served with fries.</p>
+          <div class="row"><span class="price">₱450</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="burgers" data-name="Crispy Chicken Burger" data-price="450">
+          <h3>Crispy Chicken Burger</h3>
+          <p class="desc">Deep-fried crispy chicken in a toasted burger bun. Original or spicy.</p>
+          <div class="row"><span class="price">₱450</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="burgers" data-name="Cheesedog and Bacon Sandwich" data-price="385">
+          <h3>Cheesedog &amp; Bacon Sandwich</h3>
+          <p class="desc">Cheesy hotdog in a soft bun topped with lettuce, mustard, ketchup and bacon.</p>
+          <div class="row"><span class="price">₱385</span><button class="add">Add +</button></div>
+        </article>
+
+        <!-- PASTA -->
+        <article class="item" data-cat="pasta" data-name="Carbonara" data-price="495">
+          <h3>Carbonara</h3>
+          <p class="desc">Silky cream sauce with Parmesan cheese, crisp bacon. Served with sourdough garlic bread.</p>
+          <div class="row"><span class="price">₱495</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pasta" data-name="Truffle Cream" data-price="495">
+          <h3>Truffle Cream</h3>
+          <p class="desc">Penne in a creamy truffle sauce with mushrooms and Parmesan.</p>
+          <div class="row"><span class="price">₱495</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pasta" data-name="Shrimp Scampi" data-price="520">
+          <h3>Shrimp Scampi</h3>
+          <p class="desc">Spaghetti with sauteed shrimp in garlic butter sauce with capers.</p>
+          <div class="row"><span class="price">₱520</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pasta" data-name="Lolas Spaghetti" data-price="595">
+          <h3>Lola's Spaghetti <span class="tag">For 2</span></h3>
+          <p class="desc">A beloved local classic with sweet tomato sauce, juicy hotdog slices and a generous topping of cheese.</p>
+          <div class="row"><span class="price">₱595</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pasta" data-name="Spicy Vodka Rigatoni" data-price="650">
+          <h3>Spicy Vodka Rigatoni <span class="tag">For 2</span></h3>
+          <p class="desc">Rigatoni in a creamy tomato vodka sauce with chili flakes, Parmesan and fresh basil.</p>
+          <div class="row"><span class="price">₱650</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pasta" data-name="Salpicao Pasta" data-price="750">
+          <h3>Salpicao Pasta <span class="tag">For 2</span></h3>
+          <p class="desc">Garlic-seared US tenderloin beef salpicao tossed in al dente pasta with olive oil and cracked black pepper.</p>
+          <div class="row"><span class="price">₱750</span><button class="add">Add +</button></div>
+        </article>
+
+        <!-- PIZZA -->
+        <article class="item" data-cat="pizza" data-name="Margherita Pizza" data-price="899">
+          <h3>Margherita Pizza</h3>
+          <p class="desc">12-inch sourdough pizza with fresh tomato sauce, melted mozzarella and fragrant basil.</p>
+          <div class="row"><span class="price">₱899</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pizza" data-name="Cinco Formaggio" data-price="999">
+          <h3>Cinco Formaggio</h3>
+          <p class="desc">A creamy blend of five premium cheeses, made for cheese lovers.</p>
+          <div class="row"><span class="price">₱999</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pizza" data-name="Spicy Pepperoni Pizza" data-price="999">
+          <h3>Spicy Pepperoni <span class="tag">Popular</span></h3>
+          <p class="desc">Spicy pepperoni slices on a cheesy, saucy base.</p>
+          <div class="row"><span class="price">₱999</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="pizza" data-name="BBQ Birria Pizza" data-price="999">
+          <h3>BBQ Birria</h3>
+          <p class="desc">Slow-cooked pulled pork birria with smoky BBQ sauce and melted cheese.</p>
+          <div class="row"><span class="price">₱999</span><button class="add">Add +</button></div>
+        </article>
+
+        <!-- SWEETS -->
+        <article class="item" data-cat="sweets" data-name="Choco Dome Mousse" data-price="349">
+          <h3>Choco Dome Mousse</h3>
+          <p class="desc">Chocolate mousse with walnuts, strawberries and almond flakes.</p>
+          <div class="row"><span class="price">₱349</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="sweets" data-name="Brownie Ala Mode" data-price="349">
+          <h3>Brownie Ala Mode</h3>
+          <p class="desc">Warm brownies topped with almond flakes, vanilla ice cream and chocolate sauce.</p>
+          <div class="row"><span class="price">₱349</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="sweets" data-name="Tres Leches" data-price="349">
+          <h3>Tres Leches</h3>
+          <p class="desc">Delicate sponge cake infused with an extra milk bath on the side.</p>
+          <div class="row"><span class="price">₱349</span><button class="add">Add +</button></div>
+        </article>
+
+        <!-- DRINKS -->
+        <article class="item" data-cat="drinks" data-name="Cafe Latte" data-price="195">
+          <h3>Cafe Latte</h3>
+          <p class="desc">Smooth espresso with steamed milk. Hot or iced.</p>
+          <div class="row"><span class="price">₱195</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="drinks" data-name="Spanish Latte" data-price="195">
+          <h3>Spanish Latte</h3>
+          <p class="desc">Sweet and creamy espresso with condensed milk.</p>
+          <div class="row"><span class="price">₱195</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="drinks" data-name="Caramel Frappe" data-price="230">
+          <h3>Caramel Frappe</h3>
+          <p class="desc">Blended, icy and sweet with caramel.</p>
+          <div class="row"><span class="price">₱230</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="drinks" data-name="Ube Cheesecake Frappe" data-price="230">
+          <h3>Ube Cheesecake Frappe</h3>
+          <p class="desc">A Filipino favorite, blended with creamy ube cheesecake flavor.</p>
+          <div class="row"><span class="price">₱230</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="drinks" data-name="Mango Passion Fruit" data-price="230">
+          <h3>Mango Passion Fruit Cooler</h3>
+          <p class="desc">Fruity, fresh and refreshing.</p>
+          <div class="row"><span class="price">₱230</span><button class="add">Add +</button></div>
+        </article>
+        <article class="item" data-cat="drinks" data-name="Hibiscus Guyabano" data-price="230">
+          <h3>Hibiscus Guyabano Cooler</h3>
+          <p class="desc">Tangy and floral, served over ice.</p>
+          <div class="row"><span class="price">₱230</span><button class="add">Add +</button></div>
+        </article>
+
+      </div>
+
+      <p id="noResults" class="no-results" hidden>Nothing found. Try another word.</p>
+      <p class="small-note">Sample menu for a website concept. Prices may differ from the real menu.</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="wrap">
+      <h2>A Taste of Escalera</h2>
+      <p class="center">Sample photo spots. Real photos can be added with the owner's permission.</p>
+      <div class="gallery">
+        <figure class="photo p1"><span>🍕</span><figcaption>Sourdough Pizza</figcaption></figure>
+        <figure class="photo p2"><span>🍝</span><figcaption>Fresh Pasta</figcaption></figure>
+        <figure class="photo p3"><span>☕</span><figcaption>Coffee Bar</figcaption></figure>
+        <figure class="photo p4"><span>🌇</span><figcaption>Sunset Terrace</figcaption></figure>
+        <figure class="photo p5"><span>🍰</span><figcaption>Desserts</figcaption></figure>
+        <figure class="photo p6"><span>🍹</span><figcaption>Coolers</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="wrap">
+      <h2>What Guests Say</h2>
+      <div class="reviews">
+        <blockquote class="rev"><div class="stars">★★★★★</div><p>Best nachos ever! Definitely a must-try.</p><cite>Sample review</cite></blockquote>
+        <blockquote class="rev"><div class="stars">★★★★★</div><p>The pasta was creamy and the pizza was great.</p><cite>Sample review</cite></blockquote>
+        <blockquote class="rev"><div class="stars">★★★★★</div><p>Amazing sunset and city light views. Perfect for dates.</p><cite>Sample review</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section id="reserve" class="wrap">
+      <h2>Reserve a Table</h2>
+      <form id="reserveForm" class="form" novalidate>
+        <label for="rname">Full name</label>
+        <input id="rname" name="name" type="text" placeholder="Juan Dela Cruz" required>
+
+        <label for="rphone">Phone number</label>
+        <input id="rphone" name="phone" type="tel" placeholder="0900 000 0000">
+
+        <label for="rdate">Date</label>
+        <input id="rdate" name="date" type="date" required>
+
+        <label for="rtime">Time</label>
+        <select id="rtime" name="time">
+          <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+          <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+          <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+          <option selected>7:00 PM</option><option>8:00 PM</option>
+        </select>
+
+        <label for="rguests">Guests</label>
+        <select id="rguests" name="guests">
+          <option value="1">1 guest</option><option value="2" selected>2 guests</option>
+          <option value="3">3 guests</option><option value="4">4 guests</option>
+          <option value="5">5 guests</option><option value="6">6 guests</option>
+          <option value="8">7 to 8 guests</option><option value="10">9 to 10 guests</option>
+        </select>
+
+        <label for="roccasion">Occasion</label>
+        <select id="roccasion" name="occasion">
+          <option>Just dining</option><option>Birthday</option><option>Date night</option>
+          <option>Family gathering</option><option>Anniversary</option>
+        </select>
+
+        <label for="rnotes">Notes</label>
+        <textarea id="rnotes" name="notes" rows="3" placeholder="Window seat, allergies, cake, etc."></textarea>
+
+        <button type="submit" class="btn">Reserve (demo)</button>
+        <p id="msg" class="msg" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="wrap">
+      <h2>Good to Know</h2>
+      <details><summary>Do I need a reservation?</summary><p>Walk-ins are welcome, but reserving is smart on weekends and around sunset.</p></details>
+      <details><summary>Is there a kid's menu?</summary><p>Yes. There are kid's sets with crispy chicken tenders or spaghetti, served with a drink.</p></details>
+      <details><summary>Can we celebrate a birthday here?</summary><p>Yes. Add your occasion in the reservation form and note any cake requests.</p></details>
+      <details><summary>Do you offer takeout?</summary><p>Yes, most menu items can be packed to go.</p></details>
+      <p class="small-note">Sample answers for a website concept.</p>
+    </section>
+
+    <!-- VISIT -->
+    <section id="visit" class="wrap visit">
+      <h2>Visit Us</h2>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>📍 Find Us</h3>
+          <p>Eastridge Executive Village<br>Binangonan, Rizal 1940</p>
+          <p>📞 0900 000 0000 <small>(sample)</small></p>
+          <a class="btn" href="https://maps.app.goo.gl/7whexoJsb9vMS5p56" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <div class="visit-card">
+          <h3>🕒 Opening Hours <small>(sample)</small></h3>
+          <table class="hours">
+            <tr><td>Monday to Thursday</td><td>10:00 AM to 10:00 PM</td></tr>
+            <tr><td>Friday</td><td>10:00 AM to 11:00 PM</td></tr>
+            <tr><td>Saturday</td><td>9:00 AM to 11:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:00 AM to 10:00 PM</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="logo">ESCALERA</p>
+    <p>Sample website concept. Not the official site.</p>
+    <p>Designed as a portfolio demo.</p>
+  </footer>
+
+  <!-- ORDER BAR AND PANEL -->
+  <div id="panel" class="panel" hidden></div>
+  <div id="bar" class="bar">
+    <span id="count">🛒 0 items</span>
+    <button id="view" class="btn btn-small">View Order · ₱0</button>
+  </div>
+
+  <button id="toTop" class="to-top" aria-label="Back to top" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
