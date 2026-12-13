@@ -199,3 +199,38 @@ toTop.addEventListener("click", () => {
 // ========== START ==========
 drawCart();
 applyFilters();
+
+// ========== CUSTOM SMOOTH SCROLL ==========
+function smoothScrollTo(targetY, duration = 700) {
+  const startY = window.scrollY;
+  const distance = targetY - startY;
+  let startTime = null;
+
+  function ease(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+
+  function step(now) {
+    if (!startTime) startTime = now;
+    const progress = Math.min((now - startTime) / duration, 1);
+    window.scrollTo(0, startY + distance * ease(progress));
+    if (progress < 1) requestAnimationFrame(step);
+  }
+
+  requestAnimationFrame(step);
+}
+
+document.addEventListener("click", (e) => {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link) return;
+
+  const id = link.getAttribute("href").slice(1);
+  const target = id ? document.getElementById(id) : null;
+  if (!target) return;
+
+  e.preventDefault();
+  document.documentElement.style.scrollBehavior = "auto";
+  const y = target.getBoundingClientRect().top + window.scrollY - 56;
+  smoothScrollTo(y);
+  history.replaceState(null, "", "#" + id);
+});
